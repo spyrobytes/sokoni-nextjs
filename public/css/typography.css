@@ -1,0 +1,171 @@
+html {
+    font-size: 16px;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+/* Thin
+========================================================*/
+@font-face {
+    font-family: 'Aileron';
+    src: local('Aileron Thin'), local('Aileron-Thin'),
+    url('../fonts/Aileron-Thin.woff2') format('woff2'),
+    url('../fonts/Aileron-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Aileron';
+    src: local('Aileron Thin Italic'), local('Aileron-ThinItalic'),
+    url('../fonts/Aileron-ThinItalic.woff2') format('woff2'),
+    url('../fonts/Aileron-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+}
+
+/* Light
+===================================================*/
+@font-face {
+    font-family: 'Aileron';
+    src: local('Aileron Light'), local('Aileron-Light'),
+    url('../fonts/Aileron-Light.woff2') format('woff2'),
+    url('../fonts/Aileron-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Aileron';
+    src: local('Aileron Light Italic'), local('Aileron-LightItalic'),
+    url('../fonts/Aileron-LightItalic.woff2') format('woff2'),
+    url('../fonts/Aileron-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+}
+
+/* Regular
+========================================================= */
+@font-face {
+    font-family: 'Aileron';
+    src: local('Aileron Regular'), local('Aileron-Regular'),
+    url('../fonts/Aileron-Regular.woff2') format('woff2'),
+    url('../fonts/Aileron-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Aileron';
+    src: local('Aileron Italic'), local('Aileron-Italic'),
+    url('../fonts/Aileron-Italic.woff2') format('woff2'),
+    url('../fonts/Aileron-Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+}
+
+/* Semi-bold
+============================================================*/
+@font-face {
+    font-family: 'Aileron';
+    src: local('Aileron SemiBold'), local('Aileron-SemiBold'),
+    url('../fonts/Aileron-SemiBold.woff2') format('woff2'),
+    url('../fonts/Aileron-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* Heavy
+==============================================================*/
+@font-face {
+    font-family: 'Aileron';
+    src: local('Aileron Heavy'), local('Aileron-Heavy'),
+    url('../fonts/Aileron-Heavy.woff2') format('woff2'),
+    url('../fonts/Aileron-Heavy.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Aileron';
+    src: local('Aileron Heavy Italic'), local('Aileron-HeavyItalic'),
+    url('../fonts/Aileron-HeavyItalic.woff2') format('woff2'),
+    url('../fonts/Aileron-HeavyItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+}
+
+/* montserrat and chloe regular fonts
+==============================================================================*/
+/* montserrat-regular - latin */
+@font-face {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/montserrat-v23-latin-regular.woff') format('woff'); /* Modern Browsers */
+}
+/* montserrat-italic - latin */
+@font-face {
+    font-family: 'Montserrat';
+    font-style: italic;
+    font-weight: 400;
+    src: url('../fonts/montserrat-v23-latin-italic.woff') format('woff'); /* Modern Browsers */
+}
+
+/* marcellus-regular - latin */
+@font-face {
+    font-family: 'Marcellus';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/marcellus-v11-latin-regular.woff') format('woff');
+}
+
+/* Chloe font */
+@font-face {
+    font-family: 'chloeregular';
+    src: url('../fonts/chloe-regular.woff') format('woff');
+    font-weight: normal; /* 400*/
+    font-style: normal;
+}
+
+/* Font baselines for major html tags for text
+===============================================================*/
+body {
+    font-size: 1rem;
+    font-family: Aileron, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: normal;
+}
+
+h1 {
+    font-size: 3.1573345183rem; /* fallback, browsers not supporting clamp() */
+    line-height: calc(2px + 2ex + 2px);
+    margin-bottom: 0.65em;
+    font-size: clamp(2.1154141273rem, 6.041920391vw, 3.1573345183rem);
+}
+
+h2 {
+    font-size: 2.368593037rem; /* fallback, browsers not supporting clamp() */
+    line-height: calc(2px + 2ex + 2px);
+    margin-bottom: 0.65em;
+    font-size: clamp(1.5869573348rem, 5.7816357022vw, 2.368593037rem);
+}
+
+h3 {
+    font-size: 1.776889rem; /* fallback, browsers not supporting clamp() */
+    line-height: calc(2px + 2ex + 2px);
+    margin-bottom: 0.65em;
+    font-size: clamp(1.19051563rem, 5.58637337vw, 1.776889rem);
+}
+
+h4 {
+    font-size: 1.333rem; /* fallback, browsers not supporting clamp() */
+    line-height: calc(2px + 2ex + 2px);
+    margin-bottom: 0.65em;
+    font-size: clamp(1rem, 5.333vw, 1.333rem);
+}
+
+p, li, h1, h2, h3, h4 {
+    /*word-break: break-word;*/
+    /*hyphens: auto;*/
+    margin-top: 0;
+}

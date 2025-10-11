@@ -1,0 +1,119 @@
+/* business listing hero
+==============================================================================*/
+.header.biz-page--header {
+    display: flex;
+    flex-direction: column;
+    max-width: 64rem;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    padding: 0 1rem;
+}
+.block-titling .block-title {
+    font-weight: 600;
+    color: #25632d;
+}
+
+.block-titling .block-title span.dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: red;
+    border-radius: 50%;
+}
+
+.block-titling  .block-subtitle {
+    margin-top: -2rem;
+    text-transform: capitalize;
+    font-style: italic;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px darkgrey;
+}
+@media screen and (max-width: 600px) {
+    .block-titling  .block-subtitle span {
+        font-size: 1.2rem;
+    }
+}
+
+.block-titling {
+    opacity: 0;
+    transform: scale3d(1,1,1);
+    -webkit-animation: scale-up-reveal 0.6s linear forwards;
+    animation: scale-up-reveal 0.6s linear forwards;
+}
+.page-title.biz--page h1 {
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: -0.2rem;
+}
+.page-title.biz--page {
+    opacity: 0;
+    transform: scale3d(1,1,1);
+    -webkit-animation: scale-down-reveal 0.6s linear 0.7s forwards;
+    animation: scale-down-reveal 0.9s linear 0.7s forwards;
+
+}
+
+/* animation */
+/* scale-up-reveal
+============================================*/
+@-webkit-keyframes scale-up-reveal {
+    0% {
+        opacity: 0.2;
+        -webkit-transform: scale3d(0.5,0.5,0.5);
+        transform: scale3d(0.5,0.5,0.5);
+    }
+    100% {
+        opacity: 1.0;
+        -webkit-transform: scale3d(1,1,1);
+        transform: scale3d(1,1,1);
+    }
+}
+@keyframes scale-up-reveal {
+    0% {
+        opacity: 0.2;
+        -webkit-transform: scale3d(0.5,0.5,0.5);
+        transform: scale3d(0.5,0.5,0.5);
+    }
+    100% {
+        opacity: 1.0;
+        -webkit-transform: scale3d(1,1,1);
+        transform: scale3d(1,1,1);
+    }
+}
+/* scale-down-reveal
+============================================*/
+@-webkit-keyframes scale-down-reveal {
+    0% {
+        opacity: 0.5;
+        -webkit-transform: scale3d(1.5,1.5,1.5);
+        transform: scale3d(1.5,1.5,1.5);
+    }
+    50% {
+        opacity: 0.7;
+        -webkit-transform: scale3d(1.1,1.1,1.1);
+        transform: scale3d(1.1,1.1,1.1);
+    }
+    100% {
+        opacity: 1;
+        -webkit-transform: scale3d(1,1,1);
+        transform: scale3d(1,1,1);
+    }
+}
+@keyframes scale-down-reveal {
+    0% {
+        opacity: 0.5;
+        -webkit-transform: scale3d(1.5,1.5,1.5);
+        transform: scale3d(1.5,1.5,1.5);
+    }
+    50% {
+        opacity: 0.7;
+        -webkit-transform: scale3d(1.1,1.1,1.1);
+        transform: scale3d(1.1,1.1,1.1);
+    }
+    100% {
+        opacity: 1;
+        -webkit-transform: scale3d(1,1,1);
+        transform: scale3d(1,1,1);
+    }
+}

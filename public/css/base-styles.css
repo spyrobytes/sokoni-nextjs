@@ -1,0 +1,249 @@
+/* base styles
+================================================*/
+
+html,
+body,
+p,
+ol,
+ul,
+li,
+dl,
+dt,
+dd,
+blockquote,
+figure,
+fieldset,
+legend,
+textarea,
+pre,
+iframe,
+hr,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: 100%;
+    font-weight: normal;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+    margin: 0;
+}
+
+/* scroll-behavior
+must be set at the root element to work for the viewport,
+ditto for scroll-snapping
+=======================================================*/
+html {
+    box-sizing: border-box;
+    /*scroll-snap-type: y mandatory;*/ /* experimental */
+    scroll-behavior: smooth;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+
+
+iframe {
+    border: 0;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+td,
+th {
+    padding: 0;
+}
+
+td:not([align]),
+th:not([align]) {
+    text-align: inherit;
+}
+
+html {
+    background-color: white;
+    font-size: 16px;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    min-width: 300px;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    text-rendering: optimizeLegibility;
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+article,
+aside,
+figure,
+footer,
+header,
+hgroup,
+section {
+    display: block;
+}
+
+body,
+button,
+input,
+optgroup,
+select,
+textarea {
+    font-family: Aileron, -apple-system, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+
+code,
+pre {
+    -moz-osx-font-smoothing: auto;
+    -webkit-font-smoothing: auto;
+    font-family: monospace;
+}
+
+body {
+    background-color: white;
+    color: #4a4a4a; /* option: lighter,#666; darker, black (#000) */
+    font-size: 1em;
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit; /* #??*/
+}
+
+a strong {
+    color: currentColor;
+}
+
+code {
+    background-color: whitesmoke;
+    color: #da1039;
+    font-size: 0.875em;
+    font-weight: normal;
+    padding: 0.25em 0.5em 0.25em;
+}
+
+hr {
+    background-color: whitesmoke;
+    border: none;
+    display: block;
+    height: 2px;
+    margin: 1.5rem 0;
+}
+
+img,
+video {
+    display: block;
+    height: auto;
+    max-width: 100%;
+}
+
+img,
+svg {
+    vertical-align: middle;
+}
+
+figure img {
+    display: inline-block;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    vertical-align: baseline;
+}
+
+small {
+    font-size: 0.875em;
+}
+
+span {
+    font-style: inherit;
+    font-weight: inherit;
+}
+
+strong {
+    color: #363636;
+    font-weight: 700;
+}
+
+fieldset {
+    border: none;
+}
+
+pre {
+    -webkit-overflow-scrolling: touch;
+    background-color: whitesmoke;
+    color: #4a4a4a;
+    font-size: 0.875em;
+    overflow-x: auto;
+    padding: 1.25rem 1.5rem;
+    white-space: pre;
+    word-wrap: normal;
+}
+
+pre code {
+    background-color: transparent;
+    color: currentColor;
+    font-size: 1em;
+    padding: 0;
+}
+
+table td,
+table th {
+    vertical-align: top;
+}
+
+table td:not([align]),
+table th:not([align]) {
+    text-align: inherit;
+}
+
+table th {
+    color: #363636;
+}
+/* clear float, etc
+=========================================*/
+.clear:before,
+.clear:after {
+    content:" ";
+    display:table
+}
+.clear:after {
+    clear:both
+}
+
+/* Do not render */
+.hidden {
+    display: none;
+}
+
+.mobile-hide {
+    display: none;
+}

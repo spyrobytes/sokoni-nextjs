@@ -1,0 +1,208 @@
+/* about page
+==============================================================================*/
+.masthead.bep-page {
+    width: 100%;
+    min-height: calc(150rem / 16);
+}
+
+/* layouts: Grid/Flexbox container/items
+==============================================================================*/
+section:not(.masthead) {
+    margin-top: 5rem;
+    /*outline: dashed 1px red;*/ /* layout only */
+}
+
+section.about-us {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    color: #242424;
+}
+.about-us .about-title h1 {
+    font-family: Marcellus, Georgia, serif;
+    font-weight: normal;
+}
+/* our standard flex containers */
+.flx-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.flx-container.full-height {
+    min-height: 100vh;
+}
+.flx-container.md-height {
+    min-height: 75vh;
+}
+.flx-container.sm-height {
+    min-height: 50vh;
+}
+.flx-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 5rem; /* track this */
+}
+.col-left, .col-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 1rem;
+    /* for layout purpose */
+    width: 45%;
+    max-width: calc(100% / 2 - 100px);
+}
+
+/* use this for flexbox inside a grid */
+.flex-col { /* flex-col*/
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    min-height: 100%; /* fill the height of parent grid */
+}
+
+/* The grid
+mobile first: start with small device (below 500px breakpoint),
+then we scale up, using media queries
+==============================================================================*/
+.grid-container { /* grid-container */
+    width: 90%;
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    /* Just one column for small device */
+    grid-template-columns: 1fr;
+    grid-template-rows: auto; /* default*/
+    grid-gap: 20px; /* gutters around the cards */
+
+}
+
+/* Breakpoint >= 500px: we aims for two cards per row
+"grid-column" property
+shorthand for: grid-column-start, grid-column-end
+default is "auto".
+grid-column: 1 / span 2: column 1 would span 2 fractional units
+==============================================================================*/
+@media only screen and (min-width: 500px) {
+    .grid-container {
+        grid-template-columns: 1fr 1fr;
+    }
+    .grid-span-2-left {
+        grid-column: 1 / span 2; /* column start / column end*/
+    }
+    .grid-span-2-right {
+        grid-column: 3 / span 4;
+    }
+    .grid-span-2-left h1, .grid-span-2-right h1 {
+        /*font-size: 30px;*/ /* calc(30rem / 16 )*/
+    }
+}
+
+/* breakpoint >= 850px.
+for larger screen, 850px and up: we go for 4 cards per row
+==============================================================================*/
+@media only screen and (min-width: 850px) {
+    .grid-container {
+        grid-template-columns: repeat(4, 1fr); /* 1fr 1fr 1fr 1fr */
+    }
+}
+
+/* content
+==============================================================================*/
+.about-us {
+    margin-bottom: 2rem;
+}
+.about-title {
+    text-align: center;
+    /* margin-top: 2rem */
+}
+
+.about-prose {
+    /*max-width: 1200px;*/
+    max-width: 64rem; /* 1024px */
+    margin-bottom: 1rem;
+    padding: 1rem;
+}
+.about-prose.part-1 {
+    border: solid 1px #ff9900;
+    border-radius: 1rem 0;
+    /*padding: 1rem;*/
+}
+.about-prose.part-2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*min-height: 200px;*/
+    min-height: 250px;
+    background-image: url("../../images/bg-images/panels-bg-green-light.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.about-prose.part-2 h2 {
+    text-align: center;
+}
+.about-prose.part-2 .title-wrap {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.about-prose.part-2 .title-wrap span {
+    display: inline-block;
+}
+.story-wrap {
+    justify-content: center;
+    align-items: center;
+}
+.about-precis {
+    margin-top: 5rem;
+}
+.about-precis li {
+    list-style-image: url("../../images/bg-images/lines-left-green.svg");
+    margin-top: 0.625rem;
+}
+@media screen and (max-width: 500px) {
+    .about-precis {
+        margin-top: 2.5rem;
+    }
+    .about-precis li {
+        margin-left: 4.5rem; /*72px*/
+    }
+    .about-precis h2 {
+        text-align: center;
+    }
+}
+.about-action {
+    /*margin: 10rem 0 2rem;*/
+    margin: 4rem 0 2rem;
+    text-align: center;
+}
+/* Vimeo embedded video
+==============================================================================*/
+.video-wrapper {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    /*max-width: 1440px;*/
+    margin: 0 auto 5rem;
+    padding-bottom: 56.25%;
+    height: auto;z-index: 1;
+}
+@media screen and (max-width: 767px) {
+    .video-wrapper {
+        display: none;
+    }
+}
+.video-wrapper h2 {
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: -2rem;
+}
+.video-wrapper iframe {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}

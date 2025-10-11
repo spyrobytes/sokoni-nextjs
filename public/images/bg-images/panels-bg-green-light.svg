@@ -1,0 +1,19 @@
+<svg width="1840" height="833" viewBox="0 0 1840 833" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="b">
+      <stop stop-color="#fff" offset="0%"/>
+      <stop stop-color="#fff" offset="100%"/>
+    </linearGradient>
+    <path id="a" d="M0 0h1840v833H0z"/>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <mask id="c" fill="#fff">
+      <use xlink:href="#a"/>
+    </mask>
+    <use fill="#68d5a2" xlink:href="#a"/>
+    <path d="M-841.348 833c276.698 0 427.956-421 715.073-421 287.117 0 467.22 421 718.832 421H-841.348Z" fill="url(#b)" opacity=".9" mask="url(#c)"/>
+    <path d="M1235.652 421c276.698 0 427.956-421 715.073-421 287.117 0 467.22 421 718.832 421H1235.652Z" fill="url(#b)" opacity=".9" mask="url(#c)" transform="matrix(1 0 0 -1 0 421)"/>
+    <rect fill="#fff" mask="url(#c)" x="865" y="239" width="500" height="895" rx="6.8"/>
+    <rect fill="#fff" opacity=".8" mask="url(#c)" x="475" y="119" width="500" height="895" rx="6.8"/>
+  </g>
+</svg>

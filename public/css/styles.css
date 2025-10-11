@@ -1,0 +1,369 @@
+/*==============================================================================
+                 SOKONI BEP site main styles
+==============================================================================*/
+
+/* sometimes, we'll like to limit container's width
+====================================================*/
+.bounded {
+    width: 87%;
+    max-width: calc(996 * 1px);
+    margin: 0 auto;
+}
+
+/* Above the fold: fullscreen hero
+==============================================================================*/
+.masthead {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    /* may have to specify: overflow-y, overflow-x
+       for zoom quirks */
+    overflow: hidden;
+    background-image: url("../images/bg-images/simple-shiny-green-dark.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* hero wrapper */
+.masthead-shell {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    z-index: 1; /*important*/
+}
+.masthead-shell > header {
+    position: relative;
+    margin-top: 10px;
+}
+
+/* LOGO, primary navigation
+==============================================================================*/
+.top-strip {
+    position: relative;
+    display: grid;
+    /*grid-template-columns: 30% 40% 30%;*/
+    grid-template-columns: repeat(3, minmax(0px, 1fr));
+    grid-template-rows: auto;
+    gap: 10px;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    min-height: 100px;
+    margin: 0 auto;
+}
+.social-btn_wrap {
+    position: relative;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    overflow: hidden;
+    cursor: pointer;
+    width: 200px;
+    height: 60px;
+    /*background-color: white;*/
+    background-color: rgb(0 0 0 / 0.1);
+    border-radius: 80px;
+    padding: 0 18px;
+    will-change: transform;
+    -webkit-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+    margin: 0 1em; /* explore */
+}
+.social-btn_wrap:hover {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+}
+
+.social-btn_wrap span {
+    position: absolute;
+    z-index: 99;
+    width: 240px;
+    height: 72px;
+    border-radius: 80px;
+    font-size: 1.5rem;
+    text-align: center;
+    line-height: 70px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #EEEEED;
+    background-color: #25632d;
+    padding: 0 18px;
+    -webkit-transition: all 1.2s ease;
+    transition: all 1.2s ease;
+}
+/* need to give the hamburger menu icon some room to breathe
+mobile first: breakpoints
+0. 320px
+1. 480px
+2. min-width: 768px
+3. min-width: 1024px
+*/
+@media screen and (max-width: 996px) {
+    .top-strip {
+    }
+    .social-btn_wrap, .top-action-list li:nth-child(1) {
+        display: none;
+    }
+}
+@media screen and (min-width: 768px) {
+
+}
+@media screen and (min-width: 1024px) {
+    .top-strip {
+    }
+
+}
+
+/* header social share buttons
+=======================================*/
+.social-buttons img {
+    display: inline-block;
+    width: 24px;
+    height: auto;
+}
+.social-buttons a {
+    display: inline-block; /* #??*/
+}
+.social-buttons {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: distribute;
+    justify-content: space-around;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    width: 200px;
+    height: 58px;
+    border-radius: 80px;
+    cursor: default;
+}
+.social-buttons i {
+    opacity: 0;
+    color: #1F1E1E;
+    will-change: transform;
+    -webkit-transform: scale(.1);
+    transform: scale(.1);
+    -webkit-transition: all .3s ease;
+    transition: all .3s ease;
+}
+.social-buttons i:nth-of-type(1) {
+    -webkit-transition-delay: 1.1s;
+    transition-delay: 1.1s;
+}
+
+.social-buttons i:nth-of-type(2) {
+    -webkit-transition-delay: .9s;
+    transition-delay: .9s;
+}
+
+.social-buttons i:nth-of-type(3) {
+    -webkit-transition-delay: .7s;
+    transition-delay: .7s;
+}
+
+.social-btn_wrap:hover span {
+    -webkit-transition-delay: .25s;
+    transition-delay: .25s;
+    -webkit-transform: translateX(-280px);
+    transform: translateX(-280px)
+}
+
+.social-btn_wrap:hover i {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+}
+
+/* site logo
+=====================================*/
+.logo-wrapper > a {
+    display: inline-block;
+}
+.logo-wrapper img.logo-main {
+    margin: 0 auto;
+    width: 80%; /*overrides max-width: 100%*/
+}
+/* primary nav
+=====================================*/
+.top-action-wrap {
+    width: 100%;
+    display: block;
+    text-align: right;
+}
+.top-action-list {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    list-style: none;
+    text-align: right;
+}
+
+/* Styles for links/buttons
+   a.button (link as button),  button.button (de facto real button)
+==============================================================================*/
+a.button, button.button {
+    border-radius: 8px;
+    box-shadow: 0 3px 5px rgb(0 0 0 / 18%);
+    padding: 0.25em 0.75em;
+    min-width: 10ch;
+    min-height: 44px;
+    text-align: center;
+    font-size: 1.5rem;
+    line-height: 1.1;
+    color: #fff;
+    background-image: linear-gradient(to right, #2f9969, #68d5a2 50%, #25632d 50%);
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position 275ms ease;
+}
+button.button {
+    border: none;
+    background-color: transparent;
+    font-family: inherit;
+    padding: 0;
+    cursor: pointer;
+}
+@media screen and (-ms-high-contrast: active) {
+    button.button {
+        border: 2px solid currentcolor;
+    }
+}
+
+a.button:hover,
+button.button:hover,
+a.button:active,
+button.button:active {
+    background-position: 0 100%;
+}
+a.button:focus, button.button:focus {
+    outline-style: solid;
+    outline-color: transparent;
+    box-shadow: 0 0 0 4px #2f9969;
+}
+a.button--small, button.button--small {
+    font-size: 1.15rem;
+}
+a.button--block, button.button--block {
+    width: 100%;
+}
+
+
+/* primary content
+=============================================================*/
+.masthead .primary-content {
+    position: relative; /*stacking, positioning contexts*/
+    display: flex;
+    flex-direction: column;
+}
+.primary-content .hero-titling {
+    display: flex;
+    flex-direction: column;
+}
+.primary-content .title {
+    font-weight: 600;
+    color: #25632d;
+    /*background-image: linear-gradient(to right, #2f9969, #68d5a2 50%, #25632d 50%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; */
+}
+.primary-content .title > span.dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: red;
+    border-radius: 50%
+}
+.primary-content .p-subtitle {
+    text-transform: capitalize;
+    font-style: italic;
+    font-weight: bold;
+    /*letter-spacing: -0.1rem;*/
+    margin-top: -1.5rem;
+    text-shadow: 2px 2px 2px darkgrey;
+}
+
+.primary-content .hero-tagline {
+    font-size: clamp(1rem, 4vw, 2rem);
+    font-weight: bold;
+    transform: translate(100px, 150px);
+    color: white;
+    text-shadow: 2px 2px 2px #000;
+}
+/* inline-block, so that we can do some animation
+   with transform */
+.primary-content .hero-tagline span {
+    display: inline-block;
+}
+.primary-content .hero-tagline > p > span:nth-child(3) {
+    margin-left: 10%;
+}
+.primary-content .hero-tagline > p > span:nth-child(5) {
+    margin-left: 20%;
+}
+/* above fold summary
+==================================================*/
+.primary-content .precis {
+    opacity: 0; /* will animate in view */
+    align-self: center;
+    word-wrap: break-word;
+    width: 75%;
+    max-width: 65ch; /*800px*/
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    margin-top: 20rem;
+    padding: 10px;
+
+}
+.primary-content .precis > p {
+    border: solid 0 transparent;
+    padding: 10px;
+    border-radius: 2rem 0; /* for that stylish touch */
+    color: white;
+    /*background-image: linear-gradient(to right, #68d5a2, #bc1823);*/
+    background-image: linear-gradient(to right, #68d5a2, #ff9900);
+    background: rgb(0 0 0 / .3);
+}
+
+.primary-content .precis span strong {
+    font-weight: 700;
+    color: inherit;
+
+}
+.primary-content .primary-action {
+    align-self: flex-end;
+    margin-right: 6rem;
+    /*transform: translate(-100px, 0);*/
+    transform: translate(50px, -50px);
+    font-size: clamp(1.5869573348rem, 5.7816357022vw, 2.368593037rem);
+}
+@media screen and (max-width: 500px) {
+    .primary-content .primary-action {
+        margin-right: auto;
+        margin-left: auto;
+        transform: translate(0, 0);
+    }
+}
+
+/* UX: external links
+=============================================================================*/
+@font-face {
+    font-family: "FontAwesomeSolid";
+    font-weight: normal;
+    font-style: normal;
+    src : url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/webfonts/fa-solid-900.ttf") format("truetype");
+}
+/* leave the social media icon alone b/cos images require special styling */
+a[target='_blank']:not(.connect a):not(.social-buttons a)::after {
+    content: ' \f35d';
+    font-family: "FontAwesomeSolid";
+    color: rgb(125 125 125 / 0.5);
+}

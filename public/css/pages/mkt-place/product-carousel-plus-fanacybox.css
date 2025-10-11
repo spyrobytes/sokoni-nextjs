@@ -1,0 +1,72 @@
+/* Sokoni businesses: Carousel with integrated fancybox
+==============================================================================*/
+#mainCarousel.carousel {
+    width: 100%;
+    margin: 0 auto 1rem auto;
+    --carousel-button-color: #170724;
+    --carousel-button-bg: #fff;
+    --carousel-button-shadow: 0 2px 1px -1px rgb(0 0 0 / 20%),
+    0 1px 1px 0 rgb(0 0 0 / 14%), 0 1px 3px 0 rgb(0 0 0 / 12%);
+    --carousel-button-svg-width: 20px;
+    --carousel-button-svg-height: 20px;
+    --carousel-button-svg-stroke-width: 2.5;
+}
+
+#mainCarousel .carousel__slide {
+    width: 33.333%; /* about 3 slides per carousel*/
+    padding: 0;
+    /* let's get bit fancy */
+    box-shadow: 0 2px 5px rgb(0 0 0 / 10%);
+    transition: all .1s ease-in;
+}
+#mainCarousel .carousel__slide:hover {
+    top: -2px;
+    box-shadow: 0 4px 5px rgba(0,0,0,0.2);
+}
+/* experimental responsiveness*/
+@media screen and (max-width: 1240px) {
+    #mainCarousel .carousel__slide {
+        width: 50%; /* 2 slides per carousel */
+    }
+}
+@media screen and (max-width: 600px) {
+    #mainCarousel .carousel__slide {
+        width: 100%; /* one slide per carousel */
+    }
+}
+/* fancybox default cursor for is-draggable is 'grab',
+but since this is a combo (carousel + fancybox, and it is
+clickable, we opted for 'pointer' */
+#mainCarousel.is-draggable {
+    cursor: pointer;
+    cursor: grab;
+}
+/* customize position of the navigation buttons*/
+#mainCarousel .carousel__button.is-prev {
+    left: 70px;
+}
+#mainCarousel .carousel__button.is-next {
+    right: 70px;
+}
+#mainCarousel .carousel__button:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px #ff9900;
+}
+
+#thumbCarousel .carousel__slide {
+    opacity: 0.5;
+    padding: 0;
+    margin: 0.25rem;
+    width: 96px;
+    height: 64px;
+}
+
+#thumbCarousel .carousel__slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+}
+#thumbCarousel .carousel__slide.is-nav-selected {
+    opacity: 1;
+}

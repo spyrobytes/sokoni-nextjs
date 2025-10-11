@@ -1,0 +1,265 @@
+/*section BEP
+==============================================================================*/
+
+:root {
+    --color: #2f9969;
+    --transition-time: 0.5s;
+    --bg-img-cd1: url('../../images/photos-1/workshop-3.jpg');
+    --bg-img-cd2: url('../../images/photos-1/workshop-1.jpg');
+    --bg-img-cd3: url('../../images/photos-1/workshop-4.jpg');
+    --bg-filter-opacity: 0.5;
+}
+
+/* remove bg image, bg color to white */
+.section-bep {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /*max-width: ??;*/ /* todo: fix this as per media */
+    height: 100%;
+    min-height: 100vh;
+    font-family: Aileron, sans-serif;
+    background-color: white;
+    margin: 2rem 0;
+    /*overflow-y: scroll;*/
+    /*scroll-behavior: smooth;*/
+    /*scroll-snap-type: y mandatory;*/ /*#experimental*/
+
+}
+
+.section-bep > aside.description {
+    opacity: 0; /* will animate in view */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    padding: 10px;
+    font-size: 1.5em;
+    text-align: center;
+    border: solid 0 transparent;
+    border-radius: 2rem 0;
+    background-color: #68d5a2;
+    max-width: 1200px;
+    width: calc(85vw - 5%); /* this */
+    color: white;
+    background-image: linear-gradient(to right, #68d5a2, #bc1823);
+    background-image: linear-gradient(to right, #ff9900, #68d5a2);
+}
+
+.section-bep .description p span {
+    color: greenyellow;
+    background: linear-gradient(
+            to right,
+            hsl(98 100% 62%),
+            hsl(204 100% 59%)
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+}
+
+.cards-wrapper {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    grid-gap: 4rem;
+    padding: 4rem;
+    margin: 0 auto;
+    width: max-content;
+    /*scroll-snap-align: center;*/ /*#experimental*/
+}
+
+.card {
+    height: 25em;
+    width: 20em;
+    font-size: 1.5em;
+    color: white;
+    border-radius: 1em;
+    padding: 1em;
+    /* margin: 2em; */
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 0 5em -1em #68d5a2; /* new */
+    transition: all, var(--transition-time);
+    overflow: hidden;
+    border: 10px solid #ccc;
+    text-decoration: none;
+}
+
+/* changelog: removed gradient overlay
+===============================================*/
+.card-1 {
+    background-image: var(--bg-img-cd1);
+}
+.card-2 {
+    background-image: var(--bg-img-cd2);
+}
+.card-3 {
+    background-image: var(--bg-img-cd3);
+}
+
+.card:hover {
+    transform: rotate(0);
+}
+
+.card h1 {
+    margin: 0;
+    font-size: 1.5em;
+    line-height: 1.2em;
+}
+
+.card p {
+    font-size: 0.75em;
+    font-family: Aileron, sans-serif;
+    margin-top: 0.5em;
+    line-height: 2em;
+}
+
+/* - - - - -*/
+.card .content {
+    display: flex;
+    flex-direction: column;
+    position: absolute; /* added*/
+    top: 0; /*top: 25%;*/          /* added*/
+    left: 0;
+    width: 100%; /*relative to containing block element */
+    height: 100%;
+    font-size: 0.75em;
+    background: rgba(255,255,255,0.5);
+    border-radius: 0.3rem;
+    padding: 2em 0.5em; /* padding: 0 0.5em;*/
+    margin-right: 0.5em;
+    line-height: 1.5em;
+    transform: translateY(100px); /**/
+    transition: all, var(--transition-time);
+    opacity: 0;
+
+}
+/* */
+.card .content li {
+    list-style: inside;
+    margin: 20px 0; /* hack for vertical spacing for list item */
+}
+.card .content h1 {
+    text-align: center;
+}
+.card:hover .content {
+    background: var(--color);
+    color: white;
+    transform: translateY(0px); /* restore transform*/
+    opacity: 1;
+}
+
+/* magic behind the sweep effect
+ ================================*/
+.card:before, .card:after {
+    content: '';
+    transform: scale(0);
+    transform-origin: top left;
+    border-radius: 50%;
+    position: absolute;
+    left: -50%;
+    top: -50%;
+    z-index: -5;
+    transition: all, var(--transition-time);
+    transition-timing-function: ease-in-out;
+}
+
+.card:before {
+    background: #ddd;
+    width: 250%;
+    height: 250%;
+}
+
+.card:after {
+    background: white;
+    width: 200%;
+    height: 200%;
+}
+
+.card:hover {
+    color: var(--color);
+    color: black;
+    /*color: greenyellow;*/
+    /*color: #19F6E8;*/
+}
+
+.card:hover:before, .card:hover:after {
+    transform: scale(1);
+}
+.card-grid-space .caption {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    /* margin-left: 1rem; */
+    text-align: center;
+}
+.card-grid-space .card .action {
+    margin-top: 20vmin;
+    text-align: center;
+}
+.card-grid-space .card .action a {
+    border: solid 1px greenyellow;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: var(--color);
+    transform: scale(1);
+    transition: background-color .3s ease-in-out;
+}
+
+.card-grid-space .card .action a:hover {
+    background-color: black;
+
+}
+
+.t-workshops, .t-meeting, .t-events {
+    color: #666;
+
+    /*
+    background: -webkit-linear-gradient(62.38deg, #fff 50%, #adff2f 50%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; */
+}
+
+/* TODO: MEDIA QUERIES */
+@media screen and (max-width: 1570px) { /*1285, try 1570px */
+    .cards-wrapper {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 1040px) { /*900px, try 1040px */
+    .cards-wrapper {
+        grid-template-columns: 1fr;
+    }
+    .info {
+        justify-content: center;
+    }
+    .card-grid-space .caption {
+    margin-left: 0;
+    text-align: center;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .cards-wrapper {
+        padding: 4rem 2rem;
+    }
+    .card {
+        max-width: calc(100vw - 4rem);
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .info {
+        display: block;
+        text-align: center;
+    }
+    .info h1 {
+        margin: 0;
+    }
+}

@@ -1,0 +1,59 @@
+/* bep page transition animation
+==============================================================================*/
+@media screen and (min-width: 768px){
+    .flx-container.bep--program {
+        animation: expand .8s ease forwards;
+
+    }
+    .col-left.bep--program .block-titling {
+        transform: translateY(100px);
+        animation: slideUp .8s ease forwards .5s;
+    }
+
+    .col-left.bep--program .block-prose {
+        transform: translateY(300px); /*300*/
+        animation: slideUp .8s ease-in-out forwards .8s;
+    }
+
+    .col-left.bep--program .bep-features {
+        transform: translateY(300px); /* 50*/
+        animation: slideUp .8s ease-in-out  forwards 1s;
+
+    }
+    .col-right.bep--program.img-wrap {
+        animation: slideIn 1.5s ease-in-out forwards;
+    }
+}
+
+/* Page transition animation effects
+===================================== */
+@keyframes slideIn {
+    0% {
+        transform: translateX(500px) scale(.2);
+    }
+    100% {
+        transform: translateX(0px) scale(1);
+    }
+}
+
+@keyframes slideUp {
+    0% {
+        transform: translateY(300px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes expand {
+    0% {
+        transform: translateX(1400px);
+    }
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+.flx-container.bep--events {
+    transform: revert;
+}

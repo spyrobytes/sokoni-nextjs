@@ -1,0 +1,95 @@
+/* Accordion Gallery Zoom animation
+=============================================================================*/
+
+.accordion-cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10vmin;
+    overflow: hidden;
+    transform: skew(5deg); /* can skip */
+}
+.accordion-cards .accordion-card {
+    flex: 1;
+    transition: all 1s ease-in-out;
+    height: 75vmin; /**/
+    position: relative;
+}
+.accordion-cards .accordion-card .card__title {
+    color: white;
+    background: rgba(37, 99, 45, 0.75);
+    padding: 0.5em;
+    transform: rotate(-90deg);
+    transform-origin: 0% 0%;
+    transition: all 0.5s ease-in-out;
+    min-width: 100%;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    font-size: 1.5rem;
+    white-space: nowrap;
+}
+/*:hover, :focus, :active */
+.accordion-cards .accordion-card:hover,
+.accordion-cards .accordion-card:focus,
+.accordion-cards .accordion-card:active {
+    flex-grow: 10;
+}
+.accordion-cards .accordion-card:hover img,
+.accordion-cards .accordion-card:focus img,
+.accordion-cards .accordion-card:active img{
+    filter: grayscale(0); /* remove filter */
+}
+.accordion-cards .accordion-card:hover .card__title,
+.accordion-cards .accordion-card:focus .card__title,
+.accordion-cards .accordion-card:active .card__title{
+    text-align: center;
+    top: calc(100% - 2em);
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    font-size: 2em;
+    font-size: clamp(1rem, 5.333vw, 2rem);
+    transform: rotate(0deg) skew(-5deg); /* can skip this */
+}
+.accordion-cards .accordion-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 1s ease-in-out;
+    filter: grayscale(100%); /* mark this */
+    filter: grayscale(75%);
+}
+.accordion-cards .accordion-card:not(:nth-child(5)) {
+    margin-right: 1em;
+}
+
+.accordion-card .card__link {
+    font-size: 1.5rem;
+    color: white;
+    /*background: rgba(0, 0, 0, 0.5);*/
+    z-index: 2;
+    position: absolute;
+    top: calc(100% - 2em);
+    /*left: 0;*/
+    right: 0;
+    opacity: 0;
+    transition: opacity .3s ease-in;
+}
+/*996px*/
+@media screen and (max-width: 1200px) {
+    .accordion-card .card__link {
+        top: 0;
+    }
+    .accordion-cards .accordion-card:hover .card__title,
+    .accordion-cards .accordion-card:focus .card__title,
+    .accordion-cards .accordion-card:active .card__title{
+        font-size: 1rem;
+    }
+
+}
+.accordion-cards .accordion-card:hover .card__link,
+.accordion-cards .accordion-card:focus .card__link,
+.accordion-cards .accordion-card:active .card__link {
+    opacity: 1;
+}

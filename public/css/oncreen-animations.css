@@ -1,0 +1,101 @@
+/* Animation for onscreen library target
+ChangeLog /04/10/2022
+-- removed redundant styles
+==============================================================================*/
+
+/* Initial state: offset position down the y-axis*/
+.primary-content .hero-tagline span {
+    /*display: block;*/
+    -webkit-transform: translateY(50px);
+    transform: translateY(50px);
+    opacity: 0;
+}
+
+/* DRY: Same animation, taglineEmerge, to all span elements */
+.primary-content .hero-tagline.ready-to-animate span {
+    -webkit-animation-name: taglineEmerge;
+    animation-name: taglineEmerge;
+    -webkit-animation-duration: 1400ms;
+    animation-duration: 1400ms;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+}
+/* Apply varying delays to the three spanned tagline */
+.hero-tagline.ready-to-animate span:nth-child(3) {
+    -webkit-animation-delay: 300ms;
+    animation-delay: 300ms;
+}
+.hero-tagline.ready-to-animate span:nth-child(5) {
+    -webkit-animation-delay: 600ms;
+    animation-delay: 600ms;
+}
+
+/* hero summary */
+.primary-content .precis.ready-to-animate {
+    -webkit-animation-name:emergeFromWest;
+    animation-name:emergeFromWest;
+    -webkit-animation-duration: 1400ms;
+    animation-duration: 1400ms;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+    -webkit-animation-delay: 600ms;
+    animation-delay: 600ms;
+}
+
+.section-bep > aside.description.ready-to-animate {
+    -webkit-animation-name: emergeFromEast;
+    animation-name: emergeFromEast;
+    -webkit-animation-duration: 1400ms;
+    animation-duration: 1400ms;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+    -webkit-animation-delay: 50ms;
+    animation-delay: 50ms;
+}
+
+/* sokoni bep features onscreen animation
+=======================================================*/
+.feature-plate.plate-1.ready-to-animate {
+    -webkit-animation-name:emergeFromWest;
+    animation-name:emergeFromWest;
+    -webkit-animation-duration: 1400ms;
+    animation-duration: 1400ms;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+    -webkit-animation-delay: 50ms;
+    animation-delay: 50ms;
+}
+
+.feature-plate.plate-2.ready-to-animate {
+    -webkit-animation-name: emergeFromEast;
+    animation-name: emergeFromEast;
+    -webkit-animation-duration: 1400ms;
+    animation-duration: 1400ms;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+    -webkit-animation-delay: 50ms;
+    animation-delay: 500ms;
+}
+
+/* action ascent lines onscreen animation
+========================================*/
+.lines-left.ready-to-animate {
+    -webkit-animation-name: linesLeftDescend;
+    animation-name: linesLeftDescend;
+    -webkit-animation-duration: 1000ms;
+    animation-duration: 1000ms;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+    -webkit-animation-iteration-count: 1;
+    animation-iteration-count: 1;
+}
+.lines-right.ready-to-animate {
+    -webkit-animation-name: linesRightDescend;
+    animation-name: linesRightDescend;
+    -webkit-animation-duration: 1000ms;
+    animation-duration: 1000ms;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+    -webkit-animation-iteration-count: 1;
+    animation-iteration-count: 1;
+}

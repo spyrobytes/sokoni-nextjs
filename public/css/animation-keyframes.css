@@ -1,0 +1,288 @@
+/* keyframe animations to be used for onscreen element targets
+==============================================================================*/
+
+@-webkit-keyframes taglineEmerge {
+    0% {
+        -webkit-transform: translateY(50px);
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    100% {
+        -webkit-transform: translateY(0px);
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+@keyframes taglineEmerge {
+    0% {
+        -webkit-transform: translateY(50px);
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    100% {
+        -webkit-transform: translateY(0px);
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+/* BEP cards animation
+=========================================*/
+@-webkit-keyframes cardFirst {
+    0% {
+        -webkit-transform:translateX(61%);
+        transform: translate(100%, 0);
+    }
+    100% {
+        -webkit-transform:translateX(0);
+        transform: translate(0, 0);
+    }
+}
+@keyframes cardFirst {
+    0% {
+        -webkit-transform:translateX(61%);
+        transform: translate(0, 0);
+    }
+    100% {
+        -webkit-transform:translateX(0);
+        transform:translateX(0)
+    }
+}
+@-webkit-keyframes cardThird {
+    0% {
+        -webkit-transform: translate(-100%, 0px);
+        transform: translate(-100%, 0px);
+    }
+    100% {
+        -webkit-transform:translateX(0);
+        transform:translate(0, 0)
+    }
+}
+@keyframes cardThird {
+    0% {
+        -webkit-transform: translate(-100%, 0px);
+        transform: translate(-100%, 0px);
+    }
+    100% {
+        -webkit-transform:translate(0, 0);
+        transform:translate(0, 0)
+    }
+}
+
+/* emerge from right side
+=================================*/
+@-webkit-keyframes emergeFromEast {
+    0% {
+        -webkit-transform:translateX(75%);
+        transform:translateX(75%);
+        opacity:0
+    }
+    100% {
+        -webkit-transform:translateX(0);
+        transform:translateX(0);
+        opacity:1
+    }
+}
+@keyframes emergeFromEast {
+    0% {
+        -webkit-transform:translateX(75%);
+        transform:translateX(75%);
+        opacity:0
+    }
+    100% {
+        -webkit-transform:translateX(0);
+        transform:translateX(0);
+        opacity:1
+    }
+}
+/* emerge from Left
+=================================*/
+@-webkit-keyframes emergeFromWest {
+    0% {
+        -webkit-transform:translateX(-75%);
+        transform:translateX(-75%);
+        opacity:0
+    }
+    100% {
+        -webkit-transform:translateX(0);
+        transform:translateX(0);
+        opacity:1
+    }
+}
+@keyframes emergeFromWest {
+    0% {
+        -webkit-transform:translateX(-75%);
+        transform:translateX(-75%);
+        opacity:0
+    }
+    100% {
+        -webkit-transform:translateX(0);
+        transform:translateX(0);
+        opacity:1
+    }
+}
+/* rise
+=================================================*/
+@-webkit-keyframes freeRise {
+    0% {
+        opacity:0;
+        -webkit-transform:translateY(0.5em);
+        transform:translateY(0.5em)
+    }
+    100% {
+        opacity:1;
+        -webkit-transform:translateY(0);
+        transform:translateY(0)
+    }
+}
+@keyframes freeRise {
+    0% {
+        opacity:0;
+        -webkit-transform:translateY(0.5em);
+        transform:translateY(0.5em)
+    }
+    100% {
+        opacity:1;
+        -webkit-transform:translateY(0);
+        transform:translateY(0)
+    }
+}
+
+/* a variation on the rise theme
+ =========================================*/
+@-webkit-keyframes welcomeTextRise {
+    0% {
+        -webkit-transform:translateY(120px);
+        transform:translateY(120px)
+    }
+    100% {
+        -webkit-transform:translateY(0);
+        transform:translateY(0)
+    }
+}
+@keyframes welcomeTextRise {
+    0% {
+        -webkit-transform:translateY(120px);
+        transform:translateY(120px)
+    }
+    100% {
+        -webkit-transform:translateY(0);
+        transform:translateY(0)
+    }
+}
+
+/* scale into view
+=============================================*/
+@-webkit-keyframes welcomeIconEmerge {
+    0% {
+        opacity:0;
+        -webkit-transform:scaleX(0.01);
+        transform:scaleX(0.01)
+    }
+    20% {
+        opacity:1
+    }
+    100% {
+        opacity:1;
+        -webkit-transform:scaleX(1);
+        transform:scaleX(1)
+    }
+}
+@keyframes welcomeIconEmerge {
+    0% {
+        opacity:0;
+        -webkit-transform:scaleX(0.01);
+        transform:scaleX(0.01)
+    }
+    20% {
+        opacity:1
+    }
+    100% {
+        opacity:1;
+        -webkit-transform:scaleX(1);
+        transform:scaleX(1)
+    }
+}
+
+/* free fall: element vanish under the weight of gravity \:)
+=============================================================*/
+@-webkit-keyframes freeSink {
+    0% {
+        opacity:1;
+        -webkit-transform:translateY(0);
+        transform:translateY(0)
+    }
+    100% {
+        opacity:0;
+        -webkit-transform:translateY(0.5em);
+        transform:translateY(0.5em)
+    }
+}
+@keyframes freeSink {
+    0% {
+        opacity:1;
+        -webkit-transform:translateY(0);
+        transform:translateY(0)
+    }
+    100% {
+        opacity:0;
+        -webkit-transform:translateY(0.5em);
+        transform:translateY(0.5em)
+    }
+}
+
+/* some snipped contents here
+- - - - - - - - -  - - - - - - - - */
+
+/* action ascent lines onscreen keyframes
+========================================*/
+@-webkit-keyframes linesLeftDescend {
+    0% {
+        opacity: 0;
+        -webkit-transform: translate(-100px, -100px);
+        transform: translate(-100px, -100px);
+    }
+    100% {
+        opacity: 1;
+        -webkit-transform: translate(0px, 0px);
+        transform: translate(0px, 0px);
+    }
+}
+
+@-webkit-keyframes linesRightDescend {
+    0% {
+        opacity: 0;
+        -webkit-transform: translate(100px, -100px);
+        transform: translate(100px, -100px);
+    }
+    100% {
+        opacity: 1;
+        -webkit-transform: translate(0px, 0px);
+        transform: translate(0px, 0px);
+    }
+}
+@keyframes linesLeftDescend {
+    0% {
+        opacity: 0;
+        -webkit-transform: translate(-100px, -100px);
+        transform: translate(-100px, -100px);
+    }
+    100% {
+        opacity: 1;
+        -webkit-transform: translate(0px, 0px);
+        transform: translate(0px, 0px);
+    }
+}
+
+@keyframes linesRightDescend {
+    0% {
+        opacity: 0;
+        -webkit-transform: translate(100px, -100px);
+        transform: translate(100px, -100px);
+    }
+    100% {
+        opacity: 1;
+        -webkit-transform: translate(0px, 0px);
+        transform: translate(0px, 0px);
+    }
+}

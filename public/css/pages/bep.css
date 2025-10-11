@@ -1,0 +1,254 @@
+/* BEP page
+==============================================================================*/
+.masthead.bep-page {
+    width: 100%;
+    min-height: calc(150rem / 16);
+}
+.flx-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /*min-height: 75vh;*/
+}
+
+.flx-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 5rem; /* track this */
+}
+
+@media screen and (max-width: 768px) {
+    .flx-row {
+        display: flex;
+        flex-direction: column; /* initially row */
+        justify-content: space-evenly;
+        margin-top: 5rem;
+    }
+}
+
+.col-left, .col-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 1rem;
+    /* for layout purpose */
+    width: 45%;
+    max-width: calc(100% / 2 - 100px);
+}
+/*
+=======================================*/
+
+@media screen and (max-width: 1200px) {
+    .col-left, .col-right {
+        width: 45%;
+        max-width: calc(100% / 2 - 20px);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .col-left, .col-right {
+        flex-direction: column;
+        gap: 1rem;
+        width: 100%;
+        max-width: calc(100% - 2rem);
+        margin: 0 1rem;
+    }
+}
+
+.block-titling .block-title {
+    font-weight: 600;
+    color: #25632d;
+}
+.block-titling .block-title span.dot  {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: red;
+    border-radius: 50%
+}
+.block-subtitle {
+    margin-top: -2rem;
+    text-transform: capitalize;
+    font-style: italic;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px darkgrey;
+}
+
+.block-prose {
+    text-align: justify;
+}
+
+.block-prose p {
+    margin-top: 1rem;;
+}
+.col-left > aside.bep-features {
+    background-color: #25632d;
+    border-radius: 10px;
+    color: white;
+    padding: 10px;
+    margin: 0 auto;
+}
+@media screen and (max-width:  768px) {
+    .col-left > aside.bep-features {
+        margin-bottom: 0.625rem;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+.col-right .bep-action {
+    text-align: center;
+}
+@media screen and (max-width:  768px) {
+    .col-right .bep-action {
+        text-align: center;
+        margin-top: 0.625rem; /*new*/
+    }
+}
+@media screen and (max-width: 1024px) {
+    .col-right .bep-action {
+        margin-top:  -6rem;
+    }
+}
+
+.col-right .bep-action > p {
+    margin-top: 0.625rem;
+}
+
+/* BEP Events
+==============================================================================*/
+section.bep-events {
+    margin-top: 4rem;
+    min-height: calc(500rem / 16);
+    background-image: url("../../images/bg-images/panels-bg-green-light.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.bep-events h2, .bep-events aside {
+    align-self: center;
+}
+.bep-events aside {
+    margin-top: calc(-2rem + 10px)
+}
+
+@media screen and (max-width:  768px) {
+    .event-img-shell {
+        margin-top: 1rem;
+    }
+}
+
+/* event image plus hover effects
+===========================================*/
+.event-img-shell img {
+    border-radius: 0.5rem;
+    transform: scale(1) translate(0, 0);
+    transform: scale3d(1,1,1) translate3d(0, 0,0);
+    transition: transform 1200ms ease-in;
+}
+.event-img-shell img:hover {
+    transform: scale(1.3) translate(-8%, -3%);
+    transform: scale3d(1.3,1.3,1.3) translate3d(-8%, -3%, 0);
+}
+
+/* Event poster and modal - alternative widget
+==============================================================================*/
+#imgZoom {
+    width: 100%;
+    max-width: 700px; /* 300px*/
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#imgZoom:hover {opacity: 0.7;}
+
+/* The Modal (background)
+=========================*/
+.img-modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    left: 0;
+    top: 0;
+    z-index: 1; /* Sit on top */
+    padding-top: 100px; /* Location of the box */
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.75); /* Black w/ opacity */
+}
+
+/* Modal Content (image)
+==========================*/
+.commented-out.img__modal-content {
+    margin: auto;
+    display: block;
+    width: 100%;
+    max-width: 1400px;
+    height: auto;
+    cursor: pointer; /* important */
+}
+
+/* Caption of Modal Image */
+.commented-out#imgModalCaption {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    text-align: center;
+    color: #ccc;
+    padding: 10px 0;
+    height: 150px;
+}
+
+/* Add Animation */
+.commented-out.img__modal-content, #imgModalCaption {
+    -webkit-animation-name: zoomIn;
+    -webkit-animation-duration: 0.6s;
+    animation-name: zoomIn;
+    animation-duration: 0.6s;
+}
+
+@-webkit-keyframes zoomIn {
+    from {-webkit-transform:scale(0)}
+    to {-webkit-transform:scale(1)}
+}
+
+@keyframes zoomIn {
+    from {transform:scale(0)}
+    to {transform:scale(1)}
+}
+
+/* The Close Button */
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.close:hover,
+.close:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* 100% Image Width on Smaller Screens */
+@media only screen and (max-width: 700px){
+    .img__modal-content {
+        width: 100%;
+    }
+}
+
+/* BEP biz promos
+==============================================================================*/
+section.bep-promotions {
+    margin-top: 4rem;
+    min-height: 100vh;
+}
